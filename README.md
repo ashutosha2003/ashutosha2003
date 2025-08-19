@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **ashutoshamahapatra2003@gmail.com**
 
-<h3 align="left">Connect with me:www.linkedin.com/in/ashutosha-mahapatra-2950b3285</h3>
+<h3 align="left">Connect with me:www.linkedin.com/in/ashutosha-mahapatra</h3>
 <p align="left">
 </p>
 
